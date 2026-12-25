@@ -1,0 +1,20 @@
+#4
+WORD: everyone
+FILECOUNT: 1
+FILE: file1.txt  WORDCOUNT: 1
+#
+#7
+WORD: hii
+FILECOUNT: 1
+FILE: file1.txt  WORDCOUNT: 2
+#
+#7
+WORD: hi
+FILECOUNT: 1
+FILE: file2.txt  WORDCOUNT: 1
+#
+#7
+WORD: hello
+FILECOUNT: 1
+FILE: file2.txt  WORDCOUNT: 1
+#
